@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 """
-Este projeto tem como objetivo realizar o cálculo dos impostos mensais e trimestrais
+Este projeto tem como objetivo realizar o cálculo dos impostos mensais e trimestrais ok
 a partir do faturamento mensal de uma empresa. Para isso, o código aplica técnicas
 fundamentais de análise de dados, incluindo:
 
